@@ -1,0 +1,9 @@
+{
+  "name": "MyFinance - Keuangan Pribadi",
+  "short_name": "MyFinance",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090e1b",
+  "theme_color": "#0b1020",
+  "description": "Aplikasi pencatat pemasukan dan pengeluaran pribadi."
+}
